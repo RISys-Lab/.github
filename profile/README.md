@@ -30,18 +30,18 @@ We advance multimodal learning and develop foundation models that understand and
 
 | Model | Focus | Venue | Paper | Weights | Data | Website |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **[RedSage](https://github.com/RISys-Lab/RedSage)** | Cybersecurity generalist LLM | ICLR 2026 | [arXiv](https://arxiv.org/abs/2601.22159) | [🤗 8B](https://huggingface.co/RISys-Lab/RedSage-Qwen3-8B-DPO) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/redsage-datasets) | [🌐 Page](https://risys-lab.github.io/RedSage/) |
-| **[RedSage-K](https://github.com/RISys-Lab/KaliBench#released-models)** | Cybersecurity tool use on Kali Linux | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗 8B](https://huggingface.co/RISys-Lab/RedSage-K-SFT-GRPO) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐 Page](https://risys-lab.github.io/KaliBench/) |
-| **[ReasonCLIP](https://github.com/RISys-Lab/ReasonCLIP)** | Commonsense reasoning supervision for CLIP | ECCV 2026 | [arXiv](https://arxiv.org/abs/2606.26794) | [🤗 1B](https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S2) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/reasonclip-data) | [🌐 Page](https://sczhang.com/reasonclip/) |
-| **[SPARROW](https://github.com/RISys-Lab/SPARROW)** | Pixel-grounded video understanding | CVPR 2026 | [arXiv](https://arxiv.org/abs/2603.12382) | [🤗 5B](https://huggingface.co/RISys-Lab/sparrow-finetune) | [🤗 Data](https://huggingface.co/datasets/RISys-Lab/sparrow-dataset) | [🌐 Page](https://risys-lab.github.io/SPARROW/) |
+| **[RedSage](https://github.com/RISys-Lab/RedSage)** | Cybersecurity generalist LLM | ICLR&nbsp;2026 | [arXiv](https://arxiv.org/abs/2601.22159) | [🤗&nbsp;8B](https://huggingface.co/RISys-Lab/RedSage-Qwen3-8B-DPO) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/redsage-datasets) | [🌐&nbsp;Page](https://risys-lab.github.io/RedSage/) |
+| **[RedSage-K](https://github.com/RISys-Lab/KaliBench#released-models)** | Cybersecurity tool use on Kali Linux | NeurIPS&nbsp;2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗&nbsp;8B](https://huggingface.co/RISys-Lab/RedSage-K-SFT-GRPO) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐&nbsp;Page](https://risys-lab.github.io/KaliBench/) |
+| **[ReasonCLIP](https://github.com/RISys-Lab/ReasonCLIP)** | Commonsense reasoning supervision for CLIP | ECCV&nbsp;2026 | [arXiv](https://arxiv.org/abs/2606.26794) | [🤗&nbsp;1B](https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S2) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/reasonclip-data) | [🌐&nbsp;Page](https://sczhang.com/reasonclip/) |
+| **[SPARROW](https://github.com/RISys-Lab/SPARROW)** | Pixel-grounded video understanding | CVPR&nbsp;2026 | [arXiv](https://arxiv.org/abs/2603.12382) | [🤗&nbsp;5B](https://huggingface.co/RISys-Lab/sparrow-finetune) | [🤗&nbsp;Data](https://huggingface.co/datasets/RISys-Lab/sparrow-dataset) | [🌐&nbsp;Page](https://risys-lab.github.io/SPARROW/) |
 
 ## 🧪 Benchmarks
 
 | Benchmark | Focus | Venue | Paper | Data | Website |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **[KaliBench](https://github.com/RISys-Lab/KaliBench)** | Cybersecurity tool use on Kali Linux | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐 Page](https://risys-lab.github.io/KaliBench/) |
-| **[SAFIRE](https://github.com/RISys-Lab/SAFIRE)** | Safety-critical fire and smoke understanding | EMNLP 2026 Findings | [arXiv](https://arxiv.org/abs/2609.07823) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [🌐 Page](https://risys-lab.github.io/SAFIRE/) |
-| **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM MM 2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗 Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | – |
+| **[KaliBench](https://github.com/RISys-Lab/KaliBench)** | Cybersecurity tool use on Kali Linux | NeurIPS&nbsp;2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐&nbsp;Page](https://risys-lab.github.io/KaliBench/) |
+| **[SAFIRE](https://github.com/RISys-Lab/SAFIRE)** | Safety-critical fire and smoke understanding | EMNLP&nbsp;2026 Findings | [arXiv](https://arxiv.org/abs/2609.07823) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [🌐&nbsp;Page](https://risys-lab.github.io/SAFIRE/) |
+| **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM&nbsp;MM&nbsp;2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗&nbsp;Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | – |
 
 ---
 
