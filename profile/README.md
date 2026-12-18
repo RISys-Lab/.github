@@ -41,7 +41,7 @@ We advance multimodal learning and develop foundation models that understand and
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | **[KaliBench](https://github.com/RISys-Lab/KaliBench)** | Cybersecurity tool use on Kali Linux | NeurIPS&nbsp;2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐&nbsp;Page](https://risys-lab.github.io/KaliBench/) |
 | **[SAFIRE](https://github.com/RISys-Lab/SAFIRE)** | Safety-critical fire and smoke understanding | EMNLP&nbsp;2026 Findings | [arXiv](https://arxiv.org/abs/2609.07823) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [🌐&nbsp;Page](https://risys-lab.github.io/SAFIRE/) |
-| **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM&nbsp;MM&nbsp;2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗&nbsp;Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | – |
+| **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM&nbsp;MM&nbsp;2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗&nbsp;Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | [🌐&nbsp;Page](https://risys-lab.github.io/LingT2I/) |
 
 ---
 
