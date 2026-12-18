@@ -1,20 +1,50 @@
-**Welcome to Robust Intelligent Systems Lab 👋**
+<div align="center">
+
+<img src="https://github.com/RISys-Lab.png?size=200" alt="RISys-Lab" width="110">
+
+<h1>Robust Intelligent Systems Lab</h1>
+
+<h3>Multimodal Learning, Foundation Models, and AI Safety</h3>
+
+<p>
+  <a href="https://muzammal-naseer.com/"><img src="https://img.shields.io/badge/Website-muzammal--naseer.com-2E8B57?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: muzammal-naseer.com"></a>
+  <a href="https://huggingface.co/RISys-Lab"><img src="https://img.shields.io/badge/Models%20%26%20Datasets-Hugging%20Face-E08A00?style=flat-square&logo=huggingface&logoColor=white" alt="Models &amp; Datasets: Hugging Face"></a>
+  <a href="https://github.com/orgs/RISys-Lab/repositories"><img src="https://img.shields.io/badge/Code-GitHub-4B5FC1?style=flat-square&logo=github&logoColor=white" alt="Code: GitHub"></a>
+</p>
+
+<p>
+  <a href="#-overview">Overview</a> &nbsp;•&nbsp;
+  <a href="#-models">Models</a> &nbsp;•&nbsp;
+  <a href="#-benchmarks">Benchmarks</a>
+</p>
+
+</div>
+
+## 🔍 Overview
+
+**Welcome to the Robust Intelligent Systems Lab 👋**
 
 We advance multimodal learning and develop foundation models that understand and reason about the digital and physical world. AI safety is central to our research as we work to make these systems more reliable and trustworthy.
 
+## 🧠 Models
 
-**Our Models:** 
-| 🤖 Model | 🤗 Model Card | 🗂️ Dataset | 🌐 Website |
-|:---|:---|:---|:---|
-| [RedSage](https://github.com/RISys-Lab/RedSage) | [8B](https://huggingface.co/RISys-Lab/RedSage-Qwen3-8B-DPO) | [🔗 ↗](https://huggingface.co/collections/RISys-Lab/redsage-datasets) | [✨🖱️](https://risys-lab.github.io/RedSage/)
-| [RedSage-K](https://github.com/RISys-Lab/KaliBench#released-models) | [8B](https://huggingface.co/RISys-Lab/RedSage-K-SFT-GRPO) | [🔗 ↗](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models)| [✨🖱️](https://risys-lab.github.io/KaliBench/)|
-| [ReasonCLIP](https://github.com/RISys-Lab/ReasonCLIP) | [1B](https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S2) | [🔗 ↗](https://huggingface.co/collections/RISys-Lab/reasonclip-data) | [✨🖱️](https://sczhang.com/reasonclip/)|
-| [SPARROW](https://github.com/RISys-Lab/SPARROW) | [5B](https://huggingface.co/RISys-Lab/sparrow-finetune) | [🔗 ↗](https://huggingface.co/datasets/RISys-Lab/sparrow-dataset) | [✨🖱️](https://risys-lab.github.io/SPARROW/)|
+| Model | Focus | Venue | Paper | Weights | Data | Website |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **[RedSage](https://github.com/RISys-Lab/RedSage)** | Cybersecurity generalist LLM | ICLR 2026 | [arXiv](https://arxiv.org/abs/2601.22159) | [🤗 8B](https://huggingface.co/RISys-Lab/RedSage-Qwen3-8B-DPO) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/redsage-datasets) | [🌐 Page](https://risys-lab.github.io/RedSage/) |
+| **[RedSage-K](https://github.com/RISys-Lab/KaliBench#released-models)** | Cybersecurity tool use on Kali Linux | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗 8B](https://huggingface.co/RISys-Lab/RedSage-K-SFT-GRPO) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐 Page](https://risys-lab.github.io/KaliBench/) |
+| **[ReasonCLIP](https://github.com/RISys-Lab/ReasonCLIP)** | Commonsense reasoning supervision for CLIP | ECCV 2026 | [arXiv](https://arxiv.org/abs/2606.26794) | [🤗 1B](https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S2) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/reasonclip-data) | [🌐 Page](https://sczhang.com/reasonclip/) |
+| **[SPARROW](https://github.com/RISys-Lab/SPARROW)** | Pixel-grounded video understanding | CVPR 2026 | [arXiv](https://arxiv.org/abs/2603.12382) | [🤗 5B](https://huggingface.co/RISys-Lab/sparrow-finetune) | [🤗 Data](https://huggingface.co/datasets/RISys-Lab/sparrow-dataset) | [🌐 Page](https://risys-lab.github.io/SPARROW/) |
 
+## 🧪 Benchmarks
 
-**Our Benchmarks**
-|  🧪 Benchmark | 🗂️ Dataset | 🌐 Website |
-|:---|:---|:---|
-|  [KaliBench](https://github.com/RISys-Lab/KaliBench)| [🔗 ↗](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models)| [✨🖱️](https://risys-lab.github.io/KaliBench/)|
-| [SAFIRE](https://github.com/RISys-Lab/SAFIRE) | [🔗 ↗](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [✨🖱️](https://risys-lab.github.io/SAFIRE/)
-| [LingT2I](https://github.com/RISys-Lab/LingT2I) | [🔗 ↗](https://huggingface.co/datasets/RISys-Lab/LingT2I) |
+| Benchmark | Focus | Venue | Paper | Data | Website |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **[KaliBench](https://github.com/RISys-Lab/KaliBench)** | Cybersecurity tool use on Kali Linux | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2610.02206) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models) | [🌐 Page](https://risys-lab.github.io/KaliBench/) |
+| **[SAFIRE](https://github.com/RISys-Lab/SAFIRE)** | Safety-critical fire and smoke understanding | EMNLP 2026 Findings | [arXiv](https://arxiv.org/abs/2609.07823) | [🤗 Data](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [🌐 Page](https://risys-lab.github.io/SAFIRE/) |
+| **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM MM 2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗 Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | – |
+
+---
+
+<p align="center">
+  <sub>RISys-Lab, Khalifa University</sub>
+</p>
