@@ -6,6 +6,8 @@
 
 <h3>Multimodal Learning, Foundation Models, and AI Safety</h3>
 
+<p><img src="https://raw.githubusercontent.com/RISys-Lab/.github/main/profile/divider.svg" alt="" width="100%" height="3"></p>
+
 <p>
   <a href="https://muzammal-naseer.com/"><img src="https://img.shields.io/badge/Website-muzammal--naseer.com-2E8B57?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: muzammal-naseer.com"></a>
   <a href="https://huggingface.co/RISys-Lab"><img src="https://img.shields.io/badge/Models%20%26%20Datasets-Hugging%20Face-E08A00?style=flat-square&logo=huggingface&logoColor=white" alt="Models &amp; Datasets: Hugging Face"></a>
@@ -17,6 +19,8 @@
   <a href="#-models">Models</a> &nbsp;•&nbsp;
   <a href="#-benchmarks">Benchmarks</a>
 </p>
+
+<p><img src="https://raw.githubusercontent.com/RISys-Lab/.github/main/profile/divider.svg" alt="" width="100%" height="3"></p>
 
 </div>
 
@@ -43,7 +47,7 @@ We advance multimodal learning and develop foundation models that understand and
 | <img src="https://raw.githubusercontent.com/RISys-Lab/SAFIRE/main/assets/safire.png" alt="SAFIRE logo" width="36"> | **[SAFIRE](https://github.com/RISys-Lab/SAFIRE)** | Safety-critical fire and smoke understanding | EMNLP&nbsp;2026 Findings | [arXiv](https://arxiv.org/abs/2609.07823) | [🤗&nbsp;Data](https://huggingface.co/collections/RISys-Lab/safire-datasets-benchmarks-and-model) | [🌐&nbsp;Page](https://risys-lab.github.io/SAFIRE/) |
 | <img src="https://raw.githubusercontent.com/RISys-Lab/LingT2I/main/website/assets/favicon.svg" alt="LingT2I logo" width="36"> | **[LingT2I](https://github.com/RISys-Lab/LingT2I)** | Cross-lingual consistency in text-to-image generation | ACM&nbsp;MM&nbsp;2026 | [arXiv](https://arxiv.org/abs/2608.11002) | [🤗&nbsp;Data](https://huggingface.co/datasets/RISys-Lab/LingT2I) | [🌐&nbsp;Page](https://risys-lab.github.io/LingT2I/) |
 
----
+<p><img src="https://raw.githubusercontent.com/RISys-Lab/.github/main/profile/divider.svg" alt="" width="100%" height="3"></p>
 
 <p align="center">
   <sub>RISys-Lab, Khalifa University</sub>
